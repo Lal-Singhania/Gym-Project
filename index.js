@@ -20,11 +20,11 @@ const slideimage =()=>{
         });
 };
 
-const goperv = ()=>{
+function goperv(){
     count = (count -1 +slider.length)%slider.length;
     slideimage()
 }
-const gonext = ()=>{
+function gonext (){
     count = (count+1)%slider.length;
     slideimage()
 }
@@ -36,7 +36,7 @@ slider.forEach(
 
 //info send
 
-const owner = +919113373191;
+const owner = "919113373191";
 
 document.getElementById("contact").addEventListener("submit", function (e){
     e.preventDefault();
